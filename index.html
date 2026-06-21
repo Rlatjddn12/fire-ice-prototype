@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fire & Ice Prototype v2</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="bar">
+    <div class="title">🔥❄️ Fire & Ice Prototype v2</div>
+    <div class="sub">Space / Tap: 타이밍 입력 · R: 리셋</div>
+  </header>
+
+  <canvas id="c"></canvas>
+
+  <section class="panel">
+    <div class="row">
+      <label class="file">
+        <span>오디오</span>
+        <input id="audioFile" type="file" accept="audio/*" />
+      </label>
+
+      <label class="num">
+        <span>BPM</span>
+        <input id="bpm" type="number" value="120" min="60" max="240" step="1" />
+      </label>
+
+      <label class="num">
+        <span>준비(초)</span>
+        <input id="offset" type="number" value="2.5" min="0" max="10" step="0.1" />
+      </label>
+    </div>
+
+    <div class="row">
+      <button id="btnStart">Start</button>
+      <button id="btnPause">Pause</button>
+      <button id="btnReset">Reset</button>
+
+      <label class="chk">
+        <input id="chkBeep" type="checkbox" checked />
+        오디오 없으면 비프(테스트용)
+      </label>
+
+      <label class="chk">
+        <input id="chkEasyStart" type="checkbox" checked />
+        초반 6타일은 직선(연습)
+      </label>
+    </div>
+
+    <div class="small">
+      팁: 오디오 파일 없어도 Start 누르면 비프가 나와서 타이밍 연습 가능!
+    </div>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
